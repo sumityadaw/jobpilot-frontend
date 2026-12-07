@@ -1,0 +1,389 @@
+
+.resume-page {
+    width: 100%;
+    padding: 10px 4px 30px;
+    color: #243047;
+}
+
+.resume-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    gap: 20px;
+}
+
+.resume-eyebrow {
+    color: #6366f1;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.resume-heading h1 {
+    margin: 8px 0;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.resume-heading p {
+    margin: 0;
+    color: #7b8497;
+    font-size: 14px;
+}
+
+.resume-heading-icon {
+    width: 65px;
+    height: 65px;
+    display: grid;
+    place-items: center;
+    background: #eef2ff;
+    border-radius: 18px;
+    font-size: 30px;
+}
+
+.resume-content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.resume-card {
+    background: #ffffff;
+    border: 1px solid #e9edf5;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 5px 22px rgba(32, 45, 75, 0.045);
+    min-width: 0;
+}
+
+.resume-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.resume-card-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    font-size: 21px;
+}
+
+.upload-icon {
+    background: #eef2ff;
+}
+
+.details-icon {
+    background: #e8faf3;
+}
+
+.resume-card-heading h2 {
+    font-size: 17px;
+    margin: 0 0 5px;
+}
+
+.resume-card-heading p {
+    font-size: 12px;
+    color: #8992a4;
+    margin: 0;
+}
+
+.resume-drop-area {
+    border: 2px dashed #cbd3e8;
+    border-radius: 15px;
+    background: #fafbff;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.resume-upload-symbol {
+    font-size: 37px;
+    margin-bottom: 10px;
+}
+
+.resume-drop-area h3 {
+    font-size: 15px;
+    margin: 0 0 7px;
+    overflow-wrap: anywhere;
+}
+
+.resume-drop-area p {
+    color: #929bad;
+    font-size: 12px;
+    margin: 0 0 17px;
+}
+
+.resume-file-input {
+    display: none;
+}
+
+.resume-choose-button {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 9px;
+    color: #ffffff;
+    background: #6366f1;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.resume-choose-button:hover {
+    background: #4f46e5;
+}
+
+.resume-selected-file {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 9px;
+    background: #f1f5ff;
+    color: #46536d;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.resume-primary-button,
+.resume-download-button,
+.resume-delete-button {
+    border: none;
+    border-radius: 9px;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.resume-primary-button {
+    width: 100%;
+    margin-top: 18px;
+    color: white;
+    background: #6366f1;
+}
+
+.resume-primary-button:hover:not(:disabled) {
+    background: #4f46e5;
+}
+
+.resume-primary-button:disabled,
+.resume-download-button:disabled,
+.resume-delete-button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.resume-note {
+    margin: 13px 0 0;
+    text-align: center;
+    color: #939bad;
+    font-size: 11px;
+}
+
+.resume-file-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: #f8f9ff;
+    border-radius: 12px;
+}
+
+.resume-pdf-icon {
+    width: 43px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #feecec;
+    color: #dc4444;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.resume-file-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.resume-file-info h3 {
+    margin: 0 0 5px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.resume-file-info p {
+    margin: 0;
+    color: #929bad;
+    font-size: 11px;
+}
+
+.resume-status {
+    flex-shrink: 0;
+    padding: 5px 9px;
+    border-radius: 20px;
+    color: #16875d;
+    background: #e5f8ef;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.resume-info-list {
+    margin-top: 20px;
+}
+
+.resume-info-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eef0f5;
+    font-size: 12px;
+}
+
+.resume-info-row span {
+    color: #8992a4;
+}
+
+.resume-info-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+    color: #34415a;
+}
+
+.resume-skills-section {
+    margin-top: 22px;
+}
+
+.resume-skills-section h3 {
+    font-size: 14px;
+    margin: 0 0 13px;
+}
+
+.resume-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.resume-skills span {
+    padding: 7px 11px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #5558c9;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.resume-no-skills {
+    color: #929bad;
+    font-size: 12px;
+}
+
+.resume-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.resume-download-button {
+    flex: 1;
+    color: white;
+    background: #16a477;
+}
+
+.resume-download-button:hover:not(:disabled) {
+    background: #11865f;
+}
+
+.resume-delete-button {
+    color: #d94343;
+    background: #fff0f0;
+}
+
+.resume-delete-button:hover:not(:disabled) {
+    background: #ffe0e0;
+}
+
+.resume-empty-state {
+    padding: 45px 15px;
+    text-align: center;
+    color: #8992a4;
+}
+
+.resume-empty-state div {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.resume-empty-state h3 {
+    color: #34415a;
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.resume-empty-state p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.resume-alert {
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.resume-error {
+    color: #b42318;
+    background: #fff0ee;
+    border: 1px solid #ffd5d0;
+}
+
+.resume-success {
+    color: #13764e;
+    background: #e9f9f0;
+    border: 1px solid #c8efda;
+}
+
+@media (max-width: 900px) {
+    .resume-content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .resume-page {
+        padding: 5px 0 25px;
+    }
+
+    .resume-heading h1 {
+        font-size: 25px;
+    }
+
+    .resume-heading-icon {
+        width: 52px;
+        height: 52px;
+    }
+
+    .resume-card {
+        padding: 17px;
+    }
+
+    .resume-file-preview {
+        flex-wrap: wrap;
+    }
+
+    .resume-actions {
+        flex-direction: column;
+    }
+}
